@@ -1,0 +1,201 @@
+EmployeeID,Age,Gender,Department,JobRole,YearsAtCompany,WorkLifeBalance,JobSatisfaction,OverTime,RemoteWork,MentalHealthAwareness,WorkStressLevel,RecentLeaves,PerformanceRating,MentalHealthHistory,MentalHealthStatus
+1,50,Non-binary,R&D,Accountant,7,1,3,No,Yes,No,10,8,1,Yes,Good
+2,36,Female,HR,Operations Manager,1,2,3,Yes,No,No,2,6,4,Yes,Poor
+3,29,Male,Operations,Research Scientist,27,3,3,No,No,No,2,3,3,Yes,Good
+4,42,Non-binary,Operations,Operations Manager,7,4,2,Yes,No,Yes,1,0,5,No,Good
+5,40,Male,IT,Accountant,6,3,2,No,No,Yes,10,1,4,No,Moderate
+6,44,Male,Finance,HR Executive,25,2,3,Yes,No,No,8,4,5,No,Good
+7,32,Female,Finance,Data Analyst,25,2,3,Yes,Yes,No,8,4,2,No,Poor
+8,32,Non-binary,IT,HR Executive,1,3,3,Yes,No,Yes,1,7,4,No,Poor
+9,45,Non-binary,Finance,Sales Manager,21,4,4,No,Yes,No,8,5,2,Yes,Moderate
+10,57,Female,R&D,HR Executive,21,4,2,No,Yes,Yes,9,7,4,No,Good
+11,45,Female,R&D,HR Executive,2,1,4,Yes,No,No,4,1,4,No,Moderate
+12,24,Non-binary,Finance,Accountant,26,4,4,No,No,Yes,1,2,2,Yes,Good
+13,43,Non-binary,Operations,Accountant,17,3,3,No,No,No,1,5,3,No,Good
+14,23,Female,Finance,Accountant,11,2,3,No,No,No,3,9,1,No,Poor
+15,45,Male,R&D,Operations Manager,0,1,1,No,Yes,No,5,2,5,No,Good
+16,51,Male,Sales,Sales Manager,21,1,1,No,Yes,Yes,5,5,4,Yes,Good
+17,59,Female,Marketing,Accountant,11,2,4,No,No,Yes,9,5,5,No,Poor
+18,23,Male,HR,Data Analyst,4,4,2,Yes,Yes,No,10,1,2,No,Good
+19,42,Female,Sales,Operations Manager,29,2,3,Yes,Yes,No,2,6,5,Yes,Good
+20,54,Male,Finance,Marketing Specialist,29,4,3,No,Yes,No,2,1,2,No,Poor
+21,33,Male,Operations,Data Analyst,26,2,4,No,Yes,Yes,6,5,5,No,Good
+22,43,Non-binary,IT,Research Scientist,24,3,1,Yes,Yes,No,9,0,1,No,Moderate
+23,46,Non-binary,Finance,Research Scientist,16,4,2,Yes,Yes,No,1,2,1,No,Poor
+24,48,Male,Operations,Data Analyst,15,3,1,No,Yes,No,9,1,1,No,Poor
+25,49,Male,Marketing,Accountant,14,1,1,No,Yes,Yes,9,6,1,No,Moderate
+26,37,Non-binary,Finance,Marketing Specialist,22,2,1,Yes,No,No,9,3,1,No,Good
+27,36,Non-binary,R&D,Marketing Specialist,14,1,1,Yes,Yes,Yes,5,7,1,Yes,Good
+28,24,Non-binary,IT,Operations Manager,4,1,3,No,Yes,Yes,9,5,2,No,Poor
+29,58,Female,Operations,Marketing Specialist,20,1,3,No,No,No,4,9,4,No,Poor
+30,28,Male,Operations,Research Scientist,13,1,1,Yes,Yes,Yes,2,3,5,No,Moderate
+31,42,Non-binary,Operations,Sales Manager,1,2,2,Yes,No,No,6,4,1,Yes,Good
+32,30,Male,Marketing,Accountant,10,1,4,Yes,No,No,4,8,2,No,Good
+33,39,Female,Finance,Marketing Specialist,18,2,2,No,Yes,No,6,6,2,No,Good
+34,25,Female,Marketing,Operations Manager,6,2,2,Yes,Yes,No,3,9,2,No,Moderate
+35,46,Non-binary,HR,Research Scientist,5,3,2,Yes,No,Yes,6,8,4,No,Good
+36,35,Female,HR,Sales Manager,27,4,1,No,No,No,2,6,5,Yes,Poor
+37,30,Male,Finance,HR Executive,1,4,3,Yes,Yes,No,2,0,4,No,Moderate
+38,47,Non-binary,R&D,HR Executive,5,2,2,No,No,Yes,9,7,3,No,Good
+39,23,Male,Marketing,Sales Manager,17,3,1,Yes,Yes,No,7,3,2,Yes,Moderate
+40,41,Male,IT,Research Scientist,1,2,2,Yes,No,Yes,3,2,3,No,Good
+41,49,Female,Operations,Operations Manager,17,2,2,Yes,Yes,Yes,1,6,1,No,Moderate
+42,28,Female,Operations,Sales Manager,29,2,1,No,No,No,8,2,1,No,Moderate
+43,29,Female,Finance,Accountant,14,3,3,No,No,Yes,6,7,4,No,Poor
+44,56,Female,R&D,Accountant,26,4,3,No,No,No,7,5,5,No,Poor
+45,35,Female,HR,HR Executive,18,3,4,Yes,No,No,9,4,3,No,Good
+46,38,Non-binary,HR,Marketing Specialist,1,1,1,No,Yes,No,5,3,5,No,Good
+47,57,Male,Operations,Operations Manager,19,3,4,Yes,Yes,Yes,1,7,4,No,Moderate
+48,25,Male,Finance,HR Executive,24,3,4,Yes,Yes,Yes,10,7,1,Yes,Good
+49,23,Male,Marketing,Marketing Specialist,5,3,4,No,Yes,Yes,7,0,5,No,Good
+50,27,Male,HR,Marketing Specialist,0,3,3,Yes,No,No,5,8,5,No,Good
+51,25,Female,Marketing,Accountant,23,4,1,Yes,Yes,No,3,4,1,No,Moderate
+52,50,Male,R&D,Research Scientist,14,1,4,Yes,Yes,Yes,9,3,3,No,Good
+53,39,Non-binary,HR,Data Analyst,27,4,1,Yes,No,No,1,5,1,No,Moderate
+54,47,Non-binary,HR,Research Scientist,29,4,1,Yes,No,Yes,1,5,5,No,Poor
+55,55,Male,Sales,Data Analyst,22,3,3,No,No,No,1,1,3,Yes,Good
+56,31,Male,HR,Sales Manager,9,2,4,No,No,No,3,7,3,No,Good
+57,57,Non-binary,IT,Accountant,18,2,4,No,Yes,No,6,6,1,No,Good
+58,35,Non-binary,Finance,Marketing Specialist,16,4,1,No,Yes,No,10,0,5,No,Poor
+59,52,Female,Finance,Operations Manager,4,4,2,Yes,No,No,3,4,4,No,Good
+60,36,Non-binary,Marketing,Data Analyst,28,3,3,Yes,No,No,8,5,5,No,Good
+61,29,Female,R&D,Research Scientist,3,4,3,Yes,Yes,No,10,3,2,No,Good
+62,35,Female,HR,Marketing Specialist,9,3,3,No,No,Yes,2,1,4,No,Moderate
+63,44,Female,IT,Data Analyst,23,2,3,Yes,Yes,No,9,3,3,No,Good
+64,42,Female,Marketing,Data Analyst,16,2,4,No,Yes,No,3,0,4,No,Moderate
+65,37,Female,Sales,Data Analyst,9,1,4,No,No,No,5,6,3,Yes,Poor
+66,39,Male,Marketing,Operations Manager,16,2,2,No,No,No,10,1,3,No,Good
+67,45,Non-binary,Marketing,Accountant,27,4,3,No,No,No,8,1,4,No,Poor
+68,47,Female,HR,Operations Manager,19,2,3,Yes,Yes,No,2,8,3,No,Good
+69,46,Non-binary,Sales,HR Executive,23,3,1,No,No,No,6,4,3,Yes,Poor
+70,50,Non-binary,Marketing,Marketing Specialist,4,2,4,No,Yes,Yes,5,1,2,Yes,Moderate
+71,36,Female,IT,Accountant,1,1,3,Yes,Yes,Yes,10,8,5,No,Poor
+72,22,Male,IT,Accountant,5,2,2,No,No,Yes,9,8,5,Yes,Good
+73,46,Female,Finance,Accountant,20,3,2,No,No,Yes,5,0,2,No,Good
+74,28,Male,Sales,Research Scientist,1,3,4,No,No,No,2,2,4,No,Good
+75,30,Non-binary,Sales,Accountant,12,4,2,No,No,Yes,5,3,1,No,Good
+76,45,Male,Finance,Operations Manager,29,2,2,No,No,No,4,6,1,Yes,Good
+77,22,Male,Marketing,Accountant,10,3,4,Yes,No,No,7,9,1,No,Good
+78,29,Male,Sales,Sales Manager,10,1,3,Yes,Yes,Yes,6,3,2,Yes,Good
+79,45,Non-binary,IT,Marketing Specialist,15,4,3,No,Yes,No,2,1,2,Yes,Good
+80,32,Non-binary,IT,Accountant,10,1,2,No,Yes,No,5,6,3,No,Poor
+81,38,Male,HR,Marketing Specialist,18,2,2,Yes,Yes,No,7,5,1,No,Good
+82,29,Male,Sales,Sales Manager,14,2,3,Yes,No,No,7,2,4,No,Good
+83,56,Female,Marketing,Sales Manager,24,2,4,No,Yes,No,5,5,4,No,Good
+84,56,Male,Finance,Marketing Specialist,22,4,2,No,Yes,Yes,9,5,1,No,Good
+85,54,Female,Finance,Data Analyst,22,3,1,No,Yes,No,4,4,1,No,Poor
+86,26,Male,Marketing,HR Executive,15,4,4,Yes,No,No,3,3,1,No,Good
+87,49,Female,R&D,Research Scientist,10,1,2,Yes,Yes,No,4,9,2,No,Moderate
+88,28,Non-binary,Operations,Data Analyst,21,4,2,Yes,No,Yes,5,0,2,Yes,Poor
+89,30,Male,HR,Data Analyst,15,1,1,No,Yes,No,6,9,2,No,Poor
+90,29,Male,Finance,Operations Manager,7,4,1,Yes,Yes,Yes,3,5,5,Yes,Moderate
+91,33,Male,Sales,Research Scientist,3,3,3,No,No,Yes,2,1,4,No,Poor
+92,55,Male,HR,Research Scientist,7,1,4,Yes,No,Yes,4,2,4,No,Poor
+93,54,Female,Sales,Data Analyst,3,2,4,No,Yes,No,5,7,3,No,Moderate
+94,44,Male,R&D,Accountant,23,2,3,No,No,No,4,9,2,No,Moderate
+95,45,Non-binary,IT,Operations Manager,24,4,4,No,No,No,3,5,5,No,Moderate
+96,58,Non-binary,HR,Operations Manager,2,2,4,Yes,Yes,No,8,2,5,Yes,Moderate
+97,56,Male,Finance,Sales Manager,2,1,4,Yes,No,No,10,6,4,No,Moderate
+98,43,Non-binary,HR,Research Scientist,26,2,4,Yes,No,No,4,3,2,No,Good
+99,48,Male,HR,Data Analyst,28,3,4,No,No,No,2,8,3,No,Good
+100,56,Male,HR,Sales Manager,17,3,1,No,No,No,2,4,2,Yes,Good
+101,22,Non-binary,Operations,Marketing Specialist,28,4,4,No,No,Yes,1,2,1,No,Good
+102,56,Male,HR,HR Executive,25,1,1,No,No,No,4,1,2,No,Good
+103,58,Non-binary,Sales,Operations Manager,18,3,4,No,No,No,10,1,1,No,Good
+104,35,Female,IT,Marketing Specialist,18,3,3,Yes,No,No,9,2,1,No,Moderate
+105,24,Male,R&D,Marketing Specialist,20,1,2,No,No,No,7,1,3,No,Good
+106,22,Female,Marketing,Accountant,4,2,1,No,No,No,10,3,4,No,Poor
+107,26,Non-binary,HR,HR Executive,17,2,4,Yes,No,No,7,1,2,No,Good
+108,47,Female,Finance,Marketing Specialist,27,4,3,No,Yes,No,7,9,1,Yes,Good
+109,35,Female,HR,Marketing Specialist,9,2,2,Yes,No,No,8,8,2,No,Moderate
+110,48,Non-binary,Finance,HR Executive,28,1,1,Yes,No,Yes,1,1,4,Yes,Moderate
+111,30,Female,Sales,HR Executive,21,3,2,No,Yes,No,10,8,4,No,Good
+112,36,Female,Finance,Marketing Specialist,20,2,3,Yes,No,No,10,5,5,No,Poor
+113,36,Non-binary,Marketing,HR Executive,5,4,1,No,Yes,Yes,8,0,4,No,Poor
+114,47,Female,IT,Marketing Specialist,0,2,2,Yes,Yes,No,4,3,3,No,Good
+115,34,Non-binary,Finance,Marketing Specialist,4,1,4,Yes,No,No,4,0,1,Yes,Good
+116,53,Female,Finance,Accountant,8,4,1,Yes,Yes,No,4,5,5,Yes,Poor
+117,53,Non-binary,IT,Data Analyst,11,2,2,Yes,No,Yes,6,3,3,No,Moderate
+118,25,Non-binary,Marketing,Marketing Specialist,25,4,3,No,No,No,7,2,2,No,Moderate
+119,51,Female,HR,Sales Manager,13,1,3,Yes,No,No,6,2,1,Yes,Poor
+120,58,Female,Finance,Operations Manager,1,3,1,No,Yes,Yes,1,8,4,No,Good
+121,44,Female,IT,Research Scientist,16,1,2,No,Yes,Yes,8,5,1,No,Good
+122,36,Male,Sales,Data Analyst,13,1,1,No,No,No,10,8,2,No,Good
+123,50,Male,IT,Data Analyst,25,1,1,No,No,Yes,7,4,5,No,Moderate
+124,57,Male,Sales,Data Analyst,12,1,2,No,No,No,6,1,5,No,Moderate
+125,34,Non-binary,Marketing,Accountant,26,3,2,Yes,Yes,No,6,7,5,No,Moderate
+126,53,Female,HR,Marketing Specialist,8,3,4,Yes,No,Yes,5,4,4,No,Good
+127,28,Non-binary,IT,Accountant,25,4,2,Yes,No,No,6,1,3,No,Good
+128,43,Male,R&D,Marketing Specialist,24,2,3,No,No,No,9,3,3,No,Good
+129,49,Female,R&D,Accountant,14,3,1,Yes,Yes,No,10,8,1,No,Moderate
+130,23,Non-binary,Operations,Accountant,24,3,1,No,No,No,9,3,4,No,Moderate
+131,27,Female,Finance,Operations Manager,21,2,3,No,No,No,10,3,5,No,Good
+132,49,Non-binary,Marketing,Sales Manager,14,3,2,Yes,No,Yes,8,1,5,Yes,Poor
+133,49,Female,IT,Accountant,23,1,3,No,Yes,No,10,5,2,No,Good
+134,41,Male,R&D,Operations Manager,29,1,3,Yes,No,No,9,1,2,No,Poor
+135,51,Male,Finance,HR Executive,10,2,4,Yes,No,Yes,10,6,5,Yes,Good
+136,32,Female,R&D,Sales Manager,15,4,3,No,Yes,No,8,2,5,No,Moderate
+137,49,Non-binary,IT,Accountant,28,4,1,No,No,No,8,2,4,No,Good
+138,46,Male,Sales,Research Scientist,16,2,3,No,No,No,1,4,3,No,Poor
+139,54,Male,IT,Data Analyst,25,2,1,No,Yes,Yes,10,2,2,No,Good
+140,22,Male,Operations,HR Executive,3,1,1,Yes,Yes,No,5,1,3,No,Good
+141,48,Female,IT,HR Executive,0,4,1,No,No,No,4,9,4,Yes,Good
+142,34,Female,IT,Operations Manager,7,3,2,No,Yes,Yes,2,8,5,No,Good
+143,24,Non-binary,Operations,HR Executive,16,1,4,No,No,Yes,8,1,3,No,Good
+144,27,Non-binary,Marketing,Sales Manager,2,2,1,Yes,Yes,Yes,3,1,5,No,Poor
+145,29,Non-binary,IT,Accountant,28,4,1,No,No,No,4,7,5,No,Good
+146,48,Female,Operations,Accountant,19,3,2,Yes,Yes,No,7,8,1,No,Moderate
+147,30,Female,Finance,Research Scientist,14,3,1,Yes,No,No,10,6,3,No,Moderate
+148,58,Non-binary,Sales,Data Analyst,14,1,3,No,No,No,9,2,3,No,Moderate
+149,54,Non-binary,Sales,Operations Manager,23,4,3,Yes,No,Yes,2,8,5,No,Good
+150,45,Female,IT,Data Analyst,21,4,4,No,No,No,3,2,4,No,Good
+151,36,Non-binary,Marketing,HR Executive,13,2,1,No,Yes,No,4,4,1,Yes,Moderate
+152,53,Male,Marketing,Research Scientist,25,4,2,Yes,No,Yes,10,8,5,Yes,Poor
+153,53,Female,Finance,Data Analyst,27,4,3,No,Yes,Yes,1,2,2,No,Good
+154,45,Non-binary,IT,Sales Manager,22,1,2,No,Yes,Yes,7,6,2,Yes,Good
+155,33,Female,Sales,Accountant,13,4,2,No,Yes,No,2,0,1,No,Good
+156,23,Male,Marketing,HR Executive,23,3,3,No,Yes,No,5,3,4,No,Poor
+157,24,Female,IT,Research Scientist,1,1,2,No,No,No,1,3,5,No,Good
+158,58,Female,R&D,Data Analyst,12,1,3,No,No,No,3,6,3,No,Good
+159,38,Female,Marketing,Operations Manager,25,2,2,No,Yes,No,2,7,1,No,Poor
+160,23,Female,Operations,Sales Manager,13,4,3,Yes,Yes,No,1,0,4,No,Good
+161,23,Male,R&D,Sales Manager,26,2,1,No,No,No,7,4,3,Yes,Good
+162,49,Female,Marketing,Data Analyst,23,3,4,Yes,Yes,Yes,5,6,2,No,Moderate
+163,44,Female,Sales,Accountant,18,1,3,No,Yes,Yes,1,3,2,No,Poor
+164,58,Non-binary,HR,Data Analyst,6,1,3,No,Yes,Yes,6,3,3,No,Good
+165,53,Female,R&D,HR Executive,2,1,4,Yes,No,Yes,5,3,1,No,Good
+166,54,Non-binary,Finance,Data Analyst,14,3,3,No,No,No,3,5,2,No,Good
+167,22,Male,Finance,Sales Manager,22,3,3,No,Yes,No,7,6,5,No,Good
+168,40,Male,Sales,Research Scientist,13,2,2,Yes,Yes,Yes,10,1,3,No,Moderate
+169,23,Male,Marketing,Data Analyst,10,2,4,No,No,Yes,9,4,3,Yes,Good
+170,47,Male,IT,Accountant,14,2,1,No,No,No,9,3,2,No,Good
+171,53,Non-binary,Marketing,Research Scientist,27,4,3,Yes,Yes,No,9,2,1,Yes,Good
+172,27,Female,Sales,Operations Manager,12,1,4,No,No,No,2,6,5,Yes,Moderate
+173,53,Male,Finance,Marketing Specialist,17,1,2,Yes,Yes,No,3,5,1,Yes,Moderate
+174,25,Female,Marketing,Data Analyst,25,2,1,No,Yes,Yes,7,6,4,No,Poor
+175,32,Non-binary,Finance,Accountant,5,1,4,No,No,Yes,5,4,4,No,Good
+176,38,Non-binary,R&D,Research Scientist,2,2,1,No,Yes,No,2,5,2,No,Poor
+177,59,Non-binary,IT,Accountant,18,4,1,No,No,No,3,4,2,No,Poor
+178,45,Male,R&D,Operations Manager,14,4,1,No,Yes,Yes,10,6,2,No,Good
+179,26,Female,Finance,Sales Manager,24,3,3,No,Yes,No,6,1,4,Yes,Good
+180,55,Female,Finance,Accountant,22,4,3,Yes,No,No,7,4,1,No,Good
+181,27,Female,HR,Research Scientist,4,2,2,No,Yes,No,9,5,1,No,Good
+182,43,Non-binary,HR,Accountant,27,4,2,Yes,No,No,1,5,2,No,Good
+183,32,Male,R&D,Accountant,9,3,4,No,Yes,No,7,4,5,No,Good
+184,37,Non-binary,Operations,Accountant,6,1,2,Yes,Yes,No,8,9,1,Yes,Good
+185,54,Non-binary,R&D,HR Executive,24,2,1,Yes,Yes,No,3,6,4,No,Poor
+186,30,Female,HR,HR Executive,16,1,1,Yes,No,Yes,4,9,3,No,Good
+187,27,Non-binary,Finance,Sales Manager,6,3,3,No,Yes,Yes,10,7,3,No,Poor
+188,37,Female,Sales,Data Analyst,21,3,1,Yes,No,No,6,6,3,Yes,Moderate
+189,50,Male,R&D,Accountant,25,3,4,No,Yes,No,10,4,5,No,Poor
+190,24,Female,Finance,Operations Manager,29,1,1,Yes,No,Yes,7,0,2,No,Moderate
+191,41,Male,Sales,Data Analyst,11,1,1,Yes,Yes,No,4,4,4,Yes,Good
+192,57,Female,Sales,Operations Manager,24,1,4,No,No,No,8,9,5,No,Moderate
+193,40,Non-binary,HR,Data Analyst,16,1,2,No,No,Yes,5,1,4,No,Good
+194,47,Non-binary,R&D,Sales Manager,12,3,2,Yes,No,No,1,4,4,No,Good
+195,24,Male,Marketing,Accountant,19,3,4,No,No,No,4,4,2,No,Poor
+196,40,Male,IT,Accountant,24,2,3,No,No,No,3,1,3,No,Good
+197,41,Male,HR,Marketing Specialist,3,2,1,No,No,Yes,9,4,2,No,Good
+198,53,Female,HR,Operations Manager,9,1,4,Yes,Yes,No,8,3,5,No,Moderate
+199,28,Female,Marketing,Data Analyst,2,4,1,Yes,Yes,No,1,0,5,Yes,Poor
+200,54,Male,IT,Data Analyst,8,4,3,No,No,No,6,2,5,No,Moderate
